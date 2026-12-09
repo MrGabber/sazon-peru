@@ -1,0 +1,74 @@
+{
+  "ceviches": [
+    {
+      "name": "Ceviche Clásico",
+      "en": "Fresh white fish cured in bright lime juice with red onion, ají limo, sweet potato, choclo, and toasted cancha.",
+      "es": "Pescado fresco marinado en jugo de limón con cebolla roja, ají limo, camote, choclo y cancha tostada.",
+      "price": ""
+    },
+    {
+      "name": "Leche de Tigre",
+      "en": "Chilled citrus ceviche marinade served in a glass with diced fish, red onion, cilantro, and crunchy cancha corn.",
+      "es": "Jugo cítrico de ceviche servido frío en copa con trozos de pescado, cebolla roja, cilantro y cancha crocante.",
+      "price": ""
+    },
+    {
+      "name": "Jalea",
+      "en": "Crispy golden fried seafood platter served with fried yuca and bright red onion salsa criolla.",
+      "es": "Crujiente fuente de mariscos fritos acompañada de yuca frita y salsa criolla de cebolla roja.",
+      "price": ""
+    }
+  ],
+  "criollos": [
+    {
+      "name": "Lomo Saltado",
+      "en": "Seared beef strips stir-fried with red onions, tomatoes, soy sauce, and cilantro, served with fries and steamed rice.",
+      "es": "Trozos de lomo salteados al wok con cebolla roja, tomate, salsa de soya y cilantro, servidos con papas fritas y arroz.",
+      "price": ""
+    },
+    {
+      "name": "Ají de Gallina",
+      "en": "Shredded chicken simmered in a rich, creamy ají amarillo pepper sauce, garnished with black olive, egg, and rice.",
+      "es": "Pollo deshilachado en cremosa salsa de ají amarillo, acompañado de arroz blanco, aceituna negra y huevo.",
+      "price": ""
+    },
+    {
+      "name": "Arroz Chaufa de Pollo",
+      "en": "Peruvian-style fried rice with chicken.",
+      "es": "Arroz frito al estilo peruano con pollo.",
+      "price": ""
+    },
+    {
+      "name": "Chaufa de Mariscos",
+      "en": "Peruvian-style fried rice with seafood.",
+      "es": "Arroz frito al estilo peruano con mariscos.",
+      "price": ""
+    },
+    {
+      "name": "Bistec a lo Pobre",
+      "en": "Steak served with classic Peruvian sides.",
+      "es": "Bistec acompañado de guarniciones peruanas.",
+      "price": ""
+    }
+  ],
+  "entradas": [
+    {
+      "name": "Papa a la Huancaína",
+      "en": "Sliced potatoes with a creamy ají amarillo sauce.",
+      "es": "Papas en rodajas con una salsa cremosa de ají amarillo.",
+      "price": ""
+    },
+    {
+      "name": "Chilcano de Pescado",
+      "en": "Peruvian fish broth.",
+      "es": "Caldo peruano de pescado.",
+      "price": ""
+    },
+    {
+      "name": "Aguadito de Pollo",
+      "en": "Chicken soup with cilantro.",
+      "es": "Sopa de pollo con cilantro.",
+      "price": ""
+    }
+  ]
+}

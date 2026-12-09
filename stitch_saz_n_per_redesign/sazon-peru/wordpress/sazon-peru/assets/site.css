@@ -1,0 +1,140 @@
+html { scroll-padding-top: 6rem; }
+body { min-height: 100vh; }
+[hidden] { display: none !important; }
+
+:focus-visible {
+  outline: 2px solid #922c32;
+  outline-offset: 3px;
+}
+
+.bg-surface-dark :focus-visible { outline-color: #c5a36a; }
+a.bg-primary:hover { background-color: #6d2026; }
+
+.material-symbols-outlined {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  font-family: system-ui, sans-serif;
+}
+
+[data-icon="menu"]::before { content: "☰"; }
+[data-icon="close"]::before { content: "×"; font-size: 1.5em; }
+[data-icon="translate"]::before { content: "文"; }
+[data-icon="call"]::before { content: "☎"; }
+[data-icon="directions"]::before { content: "◇"; }
+[data-icon="restaurant_menu"]::before { content: "≡"; }
+[data-icon="location_on"]::before { content: "◎"; }
+[data-icon="schedule"]::before { content: "◷"; }
+[data-icon="favorite"]::before { content: "♡"; }
+[data-icon="deck"]::before { content: "☂"; }
+[data-icon="family_restroom"]::before { content: "♡"; }
+[data-icon="skillet"]::before { content: "◒"; }
+[data-icon="search"]::before {
+  content: "";
+  width: .58em;
+  height: .58em;
+  border: 1.5px solid;
+  border-radius: 50%;
+  box-shadow: .28em .28em 0 -.21em;
+  transform: translate(-.09em, -.09em);
+}
+
+#m-menu-open, nav[aria-label="Quick mobile actions"], #mobile-favorites { display: none; }
+
+dialog:not([open]) { display: none; }
+dialog::backdrop { background: rgb(33 29 26 / 90%); }
+body:has(dialog[open]) { overflow: hidden; }
+
+#site-navigation {
+  box-sizing: border-box;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  overflow: auto;
+}
+
+#site-navigation[open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#lightbox {
+  overflow: visible;
+  width: min(100%, 64rem);
+  max-width: 100%;
+  max-height: 100%;
+  margin: auto;
+  color: #faf5eb;
+  background: transparent;
+  padding-top: 4.5rem;
+}
+
+#lightbox img { max-height: 72dvh; }
+#lightbox-close { top: 1rem; right: 1rem; }
+.map-panel iframe { display: block; border: 0; width: 100%; min-height: 19rem; }
+.menu-controls > div { scrollbar-width: thin; }
+.menu-controls [aria-pressed="true"], .gal-tab[aria-pressed="true"] {
+  background: #922c32;
+  color: #fff;
+}
+.menu-controls [aria-pressed="false"], .gal-tab[aria-pressed="false"] {
+  background: #efe9dc;
+  color: #211d1a;
+}
+
+@media (max-width: 1023px) {
+  body { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
+  header > div { height: 4rem; padding-inline: 1.25rem; gap: .75rem; }
+  header .desktop-order { display: none; }
+  #m-menu-open { display: inline-flex; }
+  nav[aria-label="Quick mobile actions"] {
+    display: grid;
+    padding-bottom: calc(.625rem + env(safe-area-inset-bottom));
+  }
+  .menu-controls { top: 4rem; }
+}
+
+@media (max-width: 639px) {
+  main .px-8, footer .px-8, main.px-8 { padding-inline: 1.25rem; }
+  main .py-20, main .py-16, main .py-14, main.py-16 { padding-block: 2.5rem; }
+  main .text-display-lg { font-size: 1.75rem; line-height: 2.125rem; }
+  main .text-headline-lg { font-size: 1.625rem; line-height: 2rem; }
+  main .gap-12, main .gap-10 { gap: 1.5rem; }
+  .hero-image { position: relative; height: 14rem; }
+  .hero-image > div { display: none; }
+  .hero-copy.relative { display: block; padding: 1.75rem 1.25rem; }
+  .hero-copy .hero-title { font-size: 2rem; line-height: 2.375rem; }
+  .hero-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .hero-details { display: none; }
+  #menu-preview { display: none; }
+  #mobile-favorites { display: flex; }
+  [data-page="menu"] .menu-item { flex-direction: row; }
+  [data-page="menu"] .menu-item img { width: 5.5rem; height: 6rem; margin: .75rem 0 .75rem .75rem; border-radius: 4px; align-self: flex-start; }
+  [data-page="menu"] .menu-item > div { padding: .75rem; }
+  .menu-controls .shrink-0:not(button) { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+.map-address {
+  display: flex;
+  min-height: 14rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .625rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.map-toggle { margin-top: .25rem; }
+.map-toggle:hover { background: #faf5eb; }

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Sazón Perú’s Peruvian menu, find our hours, and visit us at 89 S Broadway in Lawrence, Massachusetts.">
+  <meta name="theme-color" content="#391821">
+  <title>Menu | Sazón Perú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap">
+  <link rel="stylesheet" href="assets/restaurant.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="contact-bar">
+    <div class="wrap contact-inner">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=89+S+Broadway+Lawrence+MA+01843">89 S Broadway, Lawrence, MA</a>
+      <a href="tel:+19786081871">(978) 608-1871</a>
+    </div>
+  </div>
+  <header class="masthead" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Sazón <em>Perú</em></a>
+      <nav aria-label="Main navigation">
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#visit">Visit Us</a>
+      </nav>
+      <a class="button button-dark header-call" href="tel:+19786081871">Call to Order</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero menu-hero">
+      <div class="wrap">
+        <p class="eyebrow">Sazón Perú · Lawrence, MA</p>
+        <h1 data-i18n-en="The menu" data-i18n-es="El menú">The menu</h1>
+        <p data-i18n-en="Explore our Peruvian house favorites." data-i18n-es="Descubre los platos peruanos favoritos de la casa.">Explore our Peruvian house favorites.</p>
+      </div>
+    </section>
+    <div class="wrap section menu-content">
+      <div class="menu-toolbar">
+        <label for="menu-search" data-i18n-en="Find a dish" data-i18n-es="Busca un plato">Find a dish</label>
+        <div class="search-row">
+          <input type="search" id="menu-search" placeholder="Ceviche, lomo, chaufa…">
+          <button type="button" id="lang-toggle" class="button button-dark" aria-pressed="false"><span id="lang-label">EN / ES</span></button>
+        </div>
+        <div class="menu-filters" aria-label="Filter by category">
+          <button type="button" data-cat="all" aria-pressed="true" data-i18n-en="All dishes" data-i18n-es="Todos los platos">All dishes</button>
+          <button type="button" data-cat="ceviches">Ceviches &amp; Mariscos</button>
+          <button type="button" data-cat="criollos">Platos Criollos</button>
+          <button type="button" data-cat="entradas">Entradas &amp; Sopas</button>
+        </div>
+      </div>
+      <p id="menu-empty" role="status" hidden data-i18n-en="No dishes found. Try another search or category." data-i18n-es="No se encontraron platos. Prueba otra búsqueda o categoría.">No dishes found. Try another search or category.</p>
+      <section class="menu-section" data-category="ceviches">
+        <h2>Ceviches &amp; Mariscos</h2>
+        <div id="dishes-ceviches" class="menu-grid cms-editable">
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Ceviche Clásico</h3>
+            <p class="cms-unlock" lang="en">Fresh white fish cured in bright lime juice with red onion, ají limo, sweet potato, choclo, and toasted cancha.</p>
+            <p class="cms-unlock" lang="es">Pescado fresco marinado en jugo de limón con cebolla roja, ají limo, camote, choclo y cancha tostada.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Leche de Tigre</h3>
+            <p class="cms-unlock" lang="en">Chilled citrus ceviche marinade served in a glass with diced fish, red onion, cilantro, and crunchy cancha corn.</p>
+            <p class="cms-unlock" lang="es">Jugo cítrico de ceviche servido frío en copa con trozos de pescado, cebolla roja, cilantro y cancha crocante.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Jalea</h3>
+            <p class="cms-unlock" lang="en">Crispy golden fried seafood platter served with fried yuca and bright red onion salsa criolla.</p>
+            <p class="cms-unlock" lang="es">Crujiente fuente de mariscos fritos acompañada de yuca frita y salsa criolla de cebolla roja.</p>
+          </article>
+        </div>
+      </section>
+      <section class="menu-section" data-category="criollos">
+        <h2>Platos Criollos</h2>
+        <div id="dishes-criollos" class="menu-grid cms-editable">
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Lomo Saltado</h3>
+            <p class="cms-unlock" lang="en">Seared beef strips stir-fried with red onions, tomatoes, soy sauce, and cilantro, served with fries and steamed rice.</p>
+            <p class="cms-unlock" lang="es">Trozos de lomo salteados al wok con cebolla roja, tomate, salsa de soya y cilantro, servidos con papas fritas y arroz.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Ají de Gallina</h3>
+            <p class="cms-unlock" lang="en">Shredded chicken simmered in a rich, creamy ají amarillo pepper sauce, garnished with black olive, egg, and rice.</p>
+            <p class="cms-unlock" lang="es">Pollo deshilachado en cremosa salsa de ají amarillo, acompañado de arroz blanco, aceituna negra y huevo.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Arroz Chaufa de Pollo</h3>
+            <p class="cms-unlock" lang="en">Peruvian-style fried rice with chicken.</p>
+            <p class="cms-unlock" lang="es">Arroz frito al estilo peruano con pollo.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Chaufa de Mariscos</h3>
+            <p class="cms-unlock" lang="en">Peruvian-style fried rice with seafood.</p>
+            <p class="cms-unlock" lang="es">Arroz frito al estilo peruano con mariscos.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Bistec a lo Pobre</h3>
+            <p class="cms-unlock" lang="en">Steak served with classic Peruvian sides.</p>
+            <p class="cms-unlock" lang="es">Bistec acompañado de guarniciones peruanas.</p>
+          </article>
+        </div>
+      </section>
+      <section class="menu-section" data-category="entradas">
+        <h2>Entradas &amp; Sopas</h2>
+        <div id="dishes-entradas" class="menu-grid cms-editable">
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Papa a la Huancaína</h3>
+            <p class="cms-unlock" lang="en">Sliced potatoes with a creamy ají amarillo sauce.</p>
+            <p class="cms-unlock" lang="es">Papas en rodajas con una salsa cremosa de ají amarillo.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Chilcano de Pescado</h3>
+            <p class="cms-unlock" lang="en">Peruvian fish broth.</p>
+            <p class="cms-unlock" lang="es">Caldo peruano de pescado.</p>
+          </article>
+          <article class="menu-item cms-repeatable cms-lock">
+            <h3 class="cms-unlock">Aguadito de Pollo</h3>
+            <p class="cms-unlock" lang="en">Chicken soup with cilantro.</p>
+            <p class="cms-unlock" lang="es">Sopa de pollo con cilantro.</p>
+          </article>
+        </div>
+      </section>
+      <aside class="hours-card menu-callout">
+        <div>
+          <h3 data-i18n-en="Ask about today’s selection" data-i18n-es="Pregunta por la selección de hoy">Ask about today’s selection</h3>
+          <p data-i18n-en="Call for current prices, specials, and takeout orders." data-i18n-es="Llama para consultar precios, especiales y pedidos para llevar.">Call for current prices, specials, and takeout orders.</p>
+        </div>
+        <a class="button button-dark" href="tel:+19786081871">(978) 608-1871</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top">Sazón <em>Perú</em></a>
+      <p>Peruvian cooking in Lawrence, Massachusetts</p>
+      <a href="menu.html">Menu</a>
+    </div>
+  </footer>
+  <!--cms-ignore-->
+  <script defer src="assets/site.js"></script>
+  <!--/cms-ignore-->
+</body>
+</html>
